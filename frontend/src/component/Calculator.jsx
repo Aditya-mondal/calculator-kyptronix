@@ -53,7 +53,7 @@ function Calculator() {
           <option value="div">Division (÷)</option>
         </select>
 
-        {/* ✅ Calculate Button */}
+        {/*  Calculate Button */}
         <button className="btn calculateBtn" onClick={handleCalculate}>
           Calculate
         </button>
